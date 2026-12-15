@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "itemrace",
+  "version": "${version}",
+  "name": "Item Speedrun",
+  "description": "Round based item race: vote for a target item, race to obtain it, leaderboard + timers. Server mode or visual-only client mode.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.itemrace.ItemRaceMod"],
+    "client": ["dev.itemrace.client.ItemRaceClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
